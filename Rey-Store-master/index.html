@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReyyStore - Top Up Games</title>
+    <link rel="stylesheet" href="./styles/index.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-top">
+          <div class="nav-brand">
+            <img src="./img/reyy_logo.png" class="main-logo" alt="ReyyStore" />
+          </div>
+
+          <div class="nav-search">
+            <div class="search-wrapper">
+              <span class="search-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"
+                  />
+                </svg>
+              </span>
+              <input type="text" placeholder="Cari Game..." />
+            </div>
+          </div>
+
+          <div class="nav-right">
+            <div class="lang-selector">
+              <img src="https://flagcdn.com/w20/id.png" alt="ID" />
+              <span>ID / IDR</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-bottom">
+          <ul class="nav-menu">
+            <li>
+              <a href="#" class="active">
+                <img src="./img/icons/SVG.svg" class="nav-icon" />
+                <span>Topup</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <img src="./img/icons/SVG1.svg" class="nav-icon" />
+                <span>Cek Transaksi</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="content">
+      <section class="hero-section">
+        <div
+          class="banner"
+          style="
+            overflow: hidden;
+            position: relative;
+            width: 100%;
+            border-radius: 15px;
+          "
+        >
+          <div
+            id="bannerWrapper"
+            style="
+              display: flex;
+              transition: transform 1s ease-in-out;
+              width: 300%;
+            "
+          >
+            <img
+              src="./img/section_banner.png"
+              style="width: 32%"
+              alt="Banner 1"
+            />
+            <img src="./img/banner_2.png" style="width: 32%" alt="Banner 2" />
+          </div>
+
+          <script>
+            (function () {
+              const wrapper = document.getElementById("bannerWrapper");
+              const imageWidth = 1250; // Ukuran gambar kamu
+              let index = 0;
+              const totalBanners = 2;
+
+              setInterval(() => {
+                index++;
+                if (index >= totalBanners) {
+                  index = 0;
+                }
+
+                // Menggunakan pixel (px) bukan lagi persen (%)
+                const offset = index * imageWidth;
+                wrapper.style.transform = `translateX(-${offset}px)`;
+              }, 4000);
+            })();
+          </script>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h3>TRENDING</h3>
+          <p>Berikut adalah beberapa produk yang paling populer saat ini</p>
+        </div>
+        <div class="grid-trending">
+          <a href="./details/freefirePage.html">
+            <div class="card-wide">
+              <img src="./img/ff_card.jpeg" />
+              <div class="card-info-bottom">
+                <span class="sub">Free Fire</span>
+                <span class="sub">Garena</span>
+              </div>
+            </div>
+          </a>
+          <a href="./details/pubgPage.html">
+            <div class="card-wide">
+              <img src="./img/pubg_card.jpeg" />
+              <div class="card-info-bottom">
+                <span class="sub">Pubg Mobile</span>
+                <span class="sub">Tencent Games</span>
+              </div>
+            </div>
+          </a>
+          <a href="./details/mobileLegendsPage.html">
+            <div class="card-wide">
+              <img src="./img/ml_card.png" />
+              <div class="card-info-bottom">
+                <span class="sub">Mobile Legends</span>
+                <span class="sub">Moonton</span>
+              </div>
+            </div>
+          </a>
+          <a href="./details/FCMobilePage.html">
+            <div class="card-wide">
+              <img src="./img/cr7_card.jpeg" />
+              <div class="card-info-bottom">
+                <span class="sub">FC Mobile</span>
+                <span class="sub">EA Sports</span>
+              </div>
+            </div>
+          </a>
+          <a href="./details/HonorsOfKIngsPage.html">
+            <div class="card-wide">
+              <img src="./img/HOK_card.png" />
+              <div class="card-info-bottom">
+                <span class="sub">Honors Of Kings</span>
+                <span class="sub">Tencent Games</span>
+              </div>
+            </div>
+          </a>
+          <a href="./details/SoullandPage.html">
+            <div class="card-wide">
+              <img src="./img/soulland_card.png" />
+              <div class="card-info-bottom">
+                <span class="sub">Soul Land: New World</span>
+                <span class="sub">Ling Chai Limited</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="category-pill">Top Up Games</div>
+        <div class="grid-games">
+          <a href="./details/freefirePage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img
+                  src="./img/ffpot_card.jpeg"
+                  class="img-main"
+                  alt="FF Background"
+                />
+                <img
+                  src="./img/fflogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Free Fire</p>
+                <p class="dev">Garena</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/pubgPage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img src="./img/pubgpot_card.png" alt="PUBG" class="img-main" />
+                <img
+                  src="./img/pubglogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">PUBG Mobile</p>
+                <p class="dev">Tencent</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/mobileLegendsPage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img src="./img/mlpot_card.jpeg" alt="ML" class="img-main" />
+                <img
+                  src="./img/mllogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Mobile Legends</p>
+                <p class="dev">Moonton</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/FCMobilePage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img src="./img/FC_card.jpeg" alt="FC" class="img-main" />
+                <img
+                  src="./img/FClogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">FC Mobile</p>
+                <p class="dev">EA Sports</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/HonorsOfKIngsPage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img src="./img/HOKpot_card.jpeg" alt="HOK" class="main-img" />
+                <img
+                  src="./img/HOKlogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Honor Of King</p>
+                <p class="dev">Tencent Games</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/SoullandPage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img
+                  src="./img/soulland_card.jpeg"
+                  alt="Soul"
+                  class="main-img"
+                />
+                <img
+                  src="./img/Soullandlogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Soul Land: New World</p>
+                <p class="dev">Ling Chai Limited</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/brawlStarsPage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img
+                  src="./img/brawlpot_card.jpeg"
+                  alt="Soul"
+                  class="main-img"
+                />
+                <img
+                  src="./img/brawllogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Brawl Stars</p>
+                <p class="dev">Supercell</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/identityVPage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img
+                  src="./img/identitypot_card.jpeg"
+                  alt="Soul"
+                  class="main-img"
+                />
+                <img
+                  src="./img/identitylogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Identity V</p>
+                <p class="dev">NetEase</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/CODPage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img src="./img/CODpot_card.jpeg" alt="Soul" class="main-img" />
+                <img
+                  src="./img/CODlogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Call Of Duty</p>
+                <p class="dev">Garena</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/BloodStrikePage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img src="./img/Blood_card.jpeg" alt="Soul" class="main-img" />
+                <img
+                  src="./img/bloodlogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Blood Strike</p>
+                <p class="dev">NetEase</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/DeltaForcePage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img
+                  src="./img/deltapot_card.jpeg"
+                  alt="Soul"
+                  class="main-img"
+                />
+                <img
+                  src="./img/deltalogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Delta Force</p>
+                <p class="dev">Garena</p>
+              </div>
+            </div>
+          </a>
+          <a href="./details/MagicChessPage.html">
+            <div class="game-card">
+              <div class="game-img">
+                <img
+                  src="./img/magicchess_card.png"
+                  alt="Soul"
+                  class="main-img"
+                />
+                <img
+                  src="./img/Magiclogo_card.png"
+                  class="img-overlay"
+                  alt="FF Logo"
+                />
+              </div>
+              <div class="game-label">
+                <p class="title">Magic Chess: Go Go</p>
+                <p class="dev">Vizta Games</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="main-footer">
+      <div class="footer-container">
+        <div class="footer-description">
+          <p>
+            Reyystore adalah partner terbaik para gamers Indonesia, platform top
+            up game dengan harga ramah kantong, proses super cepat, dan sistem
+            keamanan terjamin sehingga semua kebutuhan gaming kamu bisa selesai
+            dalam satu tempat. Spesialis top up Mobile Legends terpercaya dengan
+            harga bersaing, transaksi aman, legal 100%, dan layanan buka 24 jam
+            non-stop kapan pun kamu butuh. Reyystore berkomitmen menghadirkan
+            layanan yang konsisten, responsif, dan terus berkembang mengikuti
+            kebutuhan dunia gaming yang makin kompetitif, dengan fokus
+            memberikan pengalaman top up yang cepat, nyaman, dan tanpa ribet.
+            Follow sosial media Reyystore untuk update promo terbaru, info
+            penting, serta berbagai tips dan insight seputar dunia game, dan
+            jadilah bagian dari komunitas gamers yang aktif dan solid. Reyystore
+            adalah solusi praktis untuk semua kebutuhan top up game kamu.
+          </p>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-column">
+            <h4>Peta Situs</h4>
+            <ul>
+              <li><a href="#">Beranda</a></li>
+              <li><a href="#">Daftar Game</a></li>
+              <li><a href="#">Trending</a></li>
+              <li><a href="#">Tentang Reyystore</a></li>
+              <li><a href="#">Hubungi Kami</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Dukungan</h4>
+            <ul>
+              <li><a href="#">WhatsApp</a></li>
+              <li><a href="#">Email</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Legalitas</h4>
+            <ul>
+              <li><a href="#">Kebijakan Pribadi</a></li>
+              <li><a href="#">Syarat & Ketentuan</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Social Media</h4>
+            <ul>
+              <li><a href="#">Tiktok ReyStore</a></li>
+              <li><a href="#">Instagram ReyStore</a></li>
+              <li><a href="#">Discord ReyStore</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

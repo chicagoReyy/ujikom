@@ -1,0 +1,207 @@
+/* =========================================
+   1. VARIABEL & RESET
+   ========================================= */
+:root {
+  --bg-gradient-start: #3ba49d;
+  --bg-gradient-end: #252531;
+  --card-bg: #292a34;
+  --text-white: #ffffff;
+  --text-gray: #a0a0b0;
+  --cyan-accent: #3ce0d8;
+  --green-success: #20c976;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #403b4a;
+  color: var(--text-white);
+  background: linear-gradient(to right, #6fafb0 1%, #6fafb0 0%, #403b4a 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================================
+   2. KOTAK MODAL UTAMA
+   ========================================= */
+.modal-container {
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =========================================
+   3. IKON CENTANG & PARTIKEL
+   ========================================= */
+.icon-wrapper {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.check-circle {
+  width: 45px; /* Diperkecil dari 60px */
+  height: 45px; /* Diperkecil dari 60px */
+  background-color: var(--green-success);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  box-shadow: 0 4px 15px rgba(32, 201, 118, 0.3);
+}
+
+/* Mengubah target menjadi tag <img> */
+.check-circle img {
+  width: 200px; /* Diperkecil dari 30px */
+  height: 200px; /* Diperkecil dari 30px */
+  object-fit: contain; /* Memastikan gambar tetap proporsional dan tidak gepeng */
+}
+
+/* Hiasan Partikel Bintang & Kotak */
+.particle {
+  position: absolute;
+  z-index: 1;
+}
+.p-star-1 {
+  top: 0;
+  right: 10px;
+  color: #ff6b6b;
+  font-size: 14px;
+}
+.p-star-2 {
+  bottom: 15px;
+  left: 0;
+  color: #ff9f43;
+  font-size: 10px;
+}
+.p-dot-1 {
+  top: 15px;
+  left: 10px;
+  width: 6px;
+  height: 6px;
+  background-color: #a0a0b0;
+  transform: rotate(45deg);
+}
+.p-dot-2 {
+  bottom: 5px;
+  right: 15px;
+  width: 6px;
+  height: 6px;
+  background-color: #a0a0b0;
+  border-radius: 50%;
+}
+
+/* =========================================
+   4. TYPOGRAPHY (Judul & Subjudul)
+   ========================================= */
+.modal-title {
+  font-size: 18px;
+  color: #ebeaef;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.modal-subtitle {
+  font-size: 13px;
+  color: #ebeaef;
+  margin-bottom: 25px;
+  text-align: center;
+  max-width: 90%;
+}
+
+/* =========================================
+   5. KOTAK RINCIAN PESANAN (Card)
+   ========================================= */
+.order-details-card {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 80vh;
+  height: 48vh;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  row-gap: 35px;
+  font-size: 12px;
+  align-content: center;
+}
+
+.detail-label {
+  color: var(--text-white);
+}
+
+.detail-value {
+  color: var(--text-white);
+  font-weight: 500;
+}
+
+/* =========================================
+   6. TOMBOL AKSI
+   ========================================= */
+.modal-actions {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+}
+
+.btn {
+  flex: 1; /* Membuat kedua tombol sama panjang */
+  padding: 14px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-confirm {
+  background-color: var(--cyan-accent);
+  color: #7e768f;
+}
+
+.btn-confirm:hover {
+  background-color: #2bc4bc;
+}
+
+.btn-cancel {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.btn-cancel:hover {
+  background-color: #1a1a1a;
+}
+
+/* Responsiveness untuk layar HP yang sangat kecil */
+@media (max-width: 400px) {
+  .details-grid {
+    grid-template-columns: 100px 1fr; /* Mengurangi lebar label di HP */
+  }
+  .modal-actions {
+    flex-direction: column; /* Tombol jadi atas bawah di HP */
+  }
+}
